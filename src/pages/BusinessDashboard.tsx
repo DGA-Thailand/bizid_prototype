@@ -5,7 +5,7 @@ import { TypographyHeader, TypographyP, TypographyTitle } from "../components/ui
 import { Button } from "../components/ui/Button";
 import { Badge } from "../components/ui/Badge";
 import { useAppStore, Company } from "../lib/store";
-import { Building2, Plus, ArrowLeft, ArrowRight, FileText, UserCircle, Home } from "lucide-react";
+import { Plus, ArrowLeft, ArrowRight, FileText, UserCircle, Home } from "lucide-react";
 
 export function BusinessDashboard() {
   const navigate = useNavigate();
